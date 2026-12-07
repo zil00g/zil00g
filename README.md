@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**zil00g/zil00g** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+10 K=170
+20 READ N
+30 IF N=-1 THEN END
+40 IF N=-2 THEN PRINT:GOTO 20
+50 PRINT CHR$(N XOR K);:GOTO 20
+60 DATA 249,252,138,239,210,222,207,196,206,207,206,138
+70 DATA 232,235,249,227,233,138,220,207,216,217,195,197
+80 DATA 196,138,155,132,155,-2,233,197,218,211,216,195
+90 DATA 205,194,222,138,155,147,146,153,138,200,211,138
+100 DATA 231,195,201,216,197,217,197,204,222,-2,152,147
+110 DATA 155,152,146,138,232,211,222,207,217,138,204,216
+120 DATA 207,207,-2,229,193,-2,240,227,230,154,154,237
+130 DATA 113,-2,-1
+```
